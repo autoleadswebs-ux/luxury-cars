@@ -1,0 +1,6 @@
+{
+  "name": "Premier Auto Gallery",
+  "description": "Luxury automotive dealership and private vehicle sourcing concierge in Nigeria. Browse flagship SUVs and executive sedans or enquire directly via WhatsApp on 08108497267.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
